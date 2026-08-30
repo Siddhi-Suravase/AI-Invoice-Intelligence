@@ -1,0 +1,16 @@
+# Secrets -- never commit your real API key
+.streamlit/secrets.toml
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Evaluation assets (receipt photos are personal data -- don't commit them)
+evaluation/images/
+evaluation/ground_truth.csv
+evaluation/evaluation_report.csv
+
+# OS
+.DS_Store
